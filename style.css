@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.calculator {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  max-width: 400px;
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.calculator:hover {
+  transform: translateY(-5px);
+}
+.calculator:hover {
+  transform: translateY(-5px);
+}
+.title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 30px;
+}
+#display-text {
+  width: 100%;
+  min-height: 80px;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 25px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 20px;
+  border-radius: 15px;
+  border: none;
+  color: white;
+  font-size: 32px;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  
+}
+
+#keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+#keys button {
+  background: rgba(255, 255, 255, 0.15);
+  border: none;
+  border-radius: 15px;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  height: 70px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  /* border: 1px solid rgba(255, 255, 255, 0.1); */
+  backdrop-filter: blur(5px);
+}
+#keys .button-clear {
+  background: rgba(255, 134, 75, 1);
+}
+#keys .button-operator {
+  background: rgba(72, 149, 239, 1);
+}
+
+#keys button:hover {
+  transform: scale(1.1);
+  background: rgba(180, 229, 13, 0.5);
+}
+
+#keys .button-equal {
+  background: rgba(0, 150, 136, 1);
+}
+
+#keys .button-zero {
+  grid-column: span 2;
+}
+@media (max-width: 480px) {
+  .calculator {
+    padding: 20px;
+    margin: 10px;
+  }
+  .keys {
+    gap: 10px;
+  }
+  @media (max-width: 360px) {
+    .calculator {
+      padding: 15px;
+    }
+
+    button {
+      height: 50px;
+      font-size: 1rem;
+    }
+
+    .keys {
+      gap: 8px;
+    }
+  }
+}
